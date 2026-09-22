@@ -14,7 +14,8 @@
 
 ### Links
 
-- [Latest Android release](https://github.com/mahlernim/google-timeline-visualizer/releases/latest)
+- [Android on Google Play](https://play.google.com/store/apps/details?id=dev.mahlernim.timelinevisualizer)
 - [Web app](https://ahn-lab.org/google-timeline-visualizer/)
+- [Alternative Android APK](https://github.com/mahlernim/google-timeline-visualizer/releases/latest)
 - [Ask in Q&A](https://github.com/mahlernim/google-timeline-visualizer/discussions/categories/q-a)
 - [Report a reproducible bug](https://github.com/mahlernim/google-timeline-visualizer/issues)

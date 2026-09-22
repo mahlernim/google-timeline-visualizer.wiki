@@ -14,8 +14,9 @@ Welcome to the user guide and frequently asked questions.
 
 ## Get the app
 
-- [Latest Android release](https://github.com/mahlernim/google-timeline-visualizer/releases/latest)
+- [Timeline Visualizer Original by MahlerLab on Google Play](https://play.google.com/store/apps/details?id=dev.mahlernim.timelinevisualizer)
 - [Web app for iPhone, iPad, Android, and desktop](https://ahn-lab.org/google-timeline-visualizer/)
+- [Alternative Android APK from the official GitHub release](https://github.com/mahlernim/google-timeline-visualizer/releases/latest)
 
 ## Get help
 
